@@ -4,8 +4,8 @@ dotenv.config();
 
 import express from "express";
 import { init, sequelize } from "./config/db.js";
-import CountryModel from "./models/Country.js";
-import MetaModel from "./models/Meta.js";
+import CountryModel from "./models/country.js";
+import MetaModel from "./models/meta.js";
 import countryRoutes from "./routes/countryRoutes.js";
 
 const app = express();

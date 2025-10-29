@@ -3,8 +3,8 @@
 
 import axios from "axios";
 import { sequelize } from "../config/db.js";
-import CountryModel from "../models/Country.js";
-import MetaModel from "../models/Meta.js";
+import CountryModel from "../models/country.js";
+import MetaModel from "../models/meta.js";
 import { generateSummaryImage } from "../utils/image.js";
 import fs from "fs";
 import path from "path";

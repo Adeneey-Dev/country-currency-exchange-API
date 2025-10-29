@@ -7,11 +7,11 @@ export default (sequelize) => {
     "Meta",
     {
       key: { type: DataTypes.STRING, primaryKey: true },
-      value: { type: DataTypes.TEXT, allowNull: true }
+      value: { type: DataTypes.TEXT, allowNull: true },
     },
     {
       tableName: "meta",
-      timestamps: false
+      timestamps: false,
     }
   );
 };
